@@ -1,0 +1,6 @@
+{
+  "urls": [
+    ["hcsr04.py", "github:thezerohz/micropython-HC-SR04/hcsr04.py"]
+  ],
+  "version": "1.0.0"
+}
